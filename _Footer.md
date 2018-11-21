@@ -1,1 +1,1 @@
-Fight the Power
+Representing Since October 90'
