@@ -30,7 +30,8 @@ User Can dynamically swap between these options at any point.
 
 ## **Search Recipe**
 ![Search](https://github.com/cormacmchale/WebApp/blob/master/G00262708WebApp/userGuideImages/SearchWithSearchResult.PNG)
-### Allows for searching the Recipe Book by name of Recipe and then Displays The result with an option for Edit/Delete.
+![SearchError](https://github.com/cormacmchale/WebApp/blob/master/G00262708WebApp/userGuideImages/errorHandlingforRecipenotFound.PNG)
+### Allows for searching the Recipe Book by name of Recipe and then Displays The result with an option for Edit/Delete. Also has client side error handling for User.
 
 ***
 
